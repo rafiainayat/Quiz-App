@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PakQuiz — Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">PakQuiz — Cultural Quiz</header>
+
+  <div class="container">
+    <div id="quizCard" class="card">
+      <div class="d-flex" style="justify-content:space-between;align-items:center;margin-bottom:10px">
+        <div id="welcome">Welcome</div>
+        <div style="text-align:right">
+          <div id="timer" class="timer">⏳ 03:00</div>
+          <div style="margin-top:6px"><button id="logoutBtn" class="btn btn-outline">Logout</button></div>
+        </div>
+      </div>
+
+      <div id="qIndex">Question 1 / 5</div>
+      <div id="qCardBody"></div>
+
+      <div style="display:flex;justify-content:space-between;margin-top:18px">
+        <button id="prevBtn" class="btn btn-outline">Previous</button>
+        <div>
+          <button id="nextBtn" class="btn btn-primary">Next</button>
+          <button id="endBtn" class="btn btn-danger">End & Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="resultCard" class="card d-none" style="margin-top:18px">
+      <div id="resultContent"></div>
+    </div>
+  </div>
+
+  <div id="confetti-root" aria-hidden="true"></div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

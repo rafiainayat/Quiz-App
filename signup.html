@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PakQuiz — Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-wrap">
+  <div class="auth-box card">
+    <h2>Create account</h2>
+    <form id="signupForm" novalidate>
+      <input id="name" type="text" placeholder="Full name" class="form-control" required>
+      <input id="email" type="email" placeholder="Email" class="form-control" required>
+      <input id="password" type="password" placeholder="Password (min 6 chars)" class="form-control" required minlength="6">
+      <button type="submit" class="btn btn-primary" style="width:100%">Sign up</button>
+    </form>
+    <p style="margin-top:12px;text-align:center;color:var(--muted)">Already have an account? <a href="login.html" style="color:inherit;font-weight:700">Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
